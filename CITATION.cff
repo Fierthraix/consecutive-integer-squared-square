@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the AI-assisted formalization and its source question; no priority claim is made."
+title: "
+Consecutive integer squared square
+"
+authors:
+  - name: "Fierthraix"
+    website: "https://github.com/Fierthraix"
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/Fierthraix/consecutive-integer-squared-square"
+keywords:
+  - Lean 4
+  - AI-assisted formalization
