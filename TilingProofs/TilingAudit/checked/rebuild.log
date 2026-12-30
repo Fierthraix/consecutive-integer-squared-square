@@ -1,0 +1,224 @@
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+Lean (version 4.37.1, x86_64-unknown-linux-gnu, commit 6be762c4573d467cf3159beda61a8e74cc269a36, Release)
+
+Built Aggregate
+Built BandBinomial
+Built BandScalesList
+Built Bounds
+Built CarryFacts
+Built CubeFlow
+Built ExchangeFacts
+Built Fingerprint
+Built GridFacts
+Built Staggered
+Built Spread
+Built Stock
+Built PairFlow
+Built BandValuation
+Built Numbers
+Built Markers
+Built Collar
+Built Packing
+Built Lengths
+Built Reserve
+Built BandFactorial
+Built StaggeredBoard
+Built Counting
+Built EdgeLift
+Built Refinement
+Built BandPrimorial
+Built StaggeredWalls
+Built FiberBalance
+Built Cuts
+Built SmallBoard
+Built Target
+Built MixedBoard
+Built BandSupply
+Built Uniform
+Built Euclidean
+Built Network
+Built Pads
+Built Residues
+Built Boundary
+Built Catalogue
+Built Distinct
+Built BandScalesPrime
+Built Mixed
+Built Diagonal
+Built Flexible
+Built Transfer
+Built Continuum
+Built TablesA
+Built TablesB
+Built Iterated
+Built Assembly
+Built TablesC
+Built Bays
+Built FlowBudget
+Built Interior
+Built Terminal
+Built Shelves
+Built FlowUnit
+Built Words
+Built FlexibleCap
+Built Schedule
+Built Identity
+Built TopFlow
+Built Powers
+Built Rules
+Built Requests
+Built Congruence
+Built TerminalRows
+Built Ledger
+Built MergeFlow
+Built Nine
+Built TerminalWord
+Built Sites
+Built PrimeSteps
+Built CommonMultiple
+Built Outer
+Built Supply
+Built EndLayer
+Built BandScales
+Built Inventory
+Built Siblings
+Built BandIndex
+Built BandSeriesCore
+Built Conclusion
+Built SkipLevel
+Built BandMixed
+Built BandProductFactors
+Built BandSeriesResidue
+Built Synthesis
+Built UseLevel
+Built BandProductWords
+Built ShelfGaps
+Built BandSeriesAssemble
+Built RouteTrees
+Built BandProduct
+Built BandSeries
+Built Dyadic
+Built RouteGrid
+Built QuotientSlots
+Built QuotientCost
+Built QuotientBound
+Built ShortDivision
+Built FreshPrimes
+Built TableSupply
+Built Sieve
+Built CutCheck
+Built ScaleDeck
+Built PrimeWindows
+Built EndTest
+Built PanelCut
+Built Blocks
+Built GapGeometry
+Built EndA00
+Built EndA10
+Built EndA20
+Built EndA30
+Built EndA50
+Built EndA40
+Built EndA60
+Built EndA70
+Built EndA80
+Built EndB00
+Built EndB10
+Built EndB20
+Built EndB30
+Built EndB40
+Built EndB50
+Built EndB60
+Built EndB70
+Built EndB80
+Built EndC00
+Built EndC10
+Built EndC20
+Built EndC30
+Built EndC40
+Built EndC50
+Built EndC60
+Built EndC70
+Built RegularA01
+Built RegularA06
+Built RegularA11
+Built RegularA16
+Built RegularA21
+Built RegularA26
+Built RegularB01
+Built RegularB06
+Built RegularB11
+Built RegularB16
+Built RegularB21
+Built RegularB26
+Built RegularC01
+Built RegularC06
+Built RegularC11
+Built RegularC16
+Built EndC80
+Built RegularC21
+Built Rounds
+Built Invoices
+Built RegularC26
+Built Stack
+Built Apportion
+Built Frames
+Built AllOrdinary
+Built Discount
+Built WholeA
+Built WholeB
+Built Zones
+Built WholeC
+Built Accounts
+Built BandBoardsBase
+Built CollectFlow
+Built VerifiedTables
+Built BandBoardsKinds
+Built DemandMap
+Built ForwardShift
+Built BandBoardsChunks
+Built Contacts
+Built BandBoards
+Built Compartments
+Built BlockSize
+Built SiteCut
+Built Booking
+Built Carried
+Built Placement
+Built SiteBoards
+Built Surface
+Built ShelfCost
+Built ShelfTransfer
+Built SquareResult
+'PSR.Consecutive.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSR.Consecutive.square_of_consecutive_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+PSR.Consecutive.square_of_consecutive_squares :
+  ∃ a n W,
+    1 ≤ a ∧
+      a + 1 < n ∧
+        0 < W ∧
+          6 * (W * W) + a * (a + 1) * (2 * a + 1) = n * (n + 1) * (2 * n + 1) ∧
+            ∃ x y,
+              (∀ (k : Nat), a < k ∧ k ≤ n → 0 ≤ x k ∧ x k + ↑k ≤ ↑W ∧ 0 ≤ y k ∧ y k + ↑k ≤ ↑W) ∧
+                (∀ (i j : Nat),
+                    a < i ∧ i ≤ n →
+                      a < j ∧ j ≤ n → i ≠ j → x i + ↑i ≤ x j ∨ x j + ↑j ≤ x i ∨ y i + ↑i ≤ y j ∨ y j + ↑j ≤ y i) ∧
+                  ∀ (u v : RealCut),
+                    (endpoint 0 ≤ u ∧ u ≤ endpoint ↑W ∧ endpoint 0 ≤ v ∧ v ≤ endpoint ↑W ↔
+                        ∃ k,
+                          (a < k ∧ k ≤ n) ∧
+                            endpoint (x k) ≤ u ∧
+                              u ≤ endpoint (x k + ↑k) ∧ endpoint (y k) ≤ v ∧ v ≤ endpoint (y k + ↑k)) ∧
+                      ∀ (i j : Nat),
+                        a < i ∧ i ≤ n →
+                          a < j ∧ j ≤ n →
+                            i ≠ j →
+                              ¬((endpoint (x i) < u ∧
+                                    u < endpoint (x i + ↑i) ∧ endpoint (y i) < v ∧ v < endpoint (y i + ↑i)) ∧
+                                  endpoint (x j) < u ∧
+                                    u < endpoint (x j + ↑j) ∧ endpoint (y j) < v ∧ v < endpoint (y j + ↑j))
+
+Replaying 189 modules
+Closure PSR.Consecutive.placement local=5482 modules=187 axioms=[Quot.sound, Classical.choice, propext]
+Closure PSR.Consecutive.square_of_consecutive_squares local=5524 modules=188 axioms=[Quot.sound, Classical.choice, propext]
+ReplayOK files=189 goals=2

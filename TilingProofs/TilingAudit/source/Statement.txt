@@ -1,0 +1,27 @@
+'PSR.Consecutive.placement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PSR.Consecutive.square_of_consecutive_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+PSR.Consecutive.square_of_consecutive_squares :
+  ∃ a n W,
+    1 ≤ a ∧
+      a + 1 < n ∧
+        0 < W ∧
+          6 * (W * W) + a * (a + 1) * (2 * a + 1) = n * (n + 1) * (2 * n + 1) ∧
+            ∃ x y,
+              (∀ (k : Nat), a < k ∧ k ≤ n → 0 ≤ x k ∧ x k + ↑k ≤ ↑W ∧ 0 ≤ y k ∧ y k + ↑k ≤ ↑W) ∧
+                (∀ (i j : Nat),
+                    a < i ∧ i ≤ n →
+                      a < j ∧ j ≤ n → i ≠ j → x i + ↑i ≤ x j ∨ x j + ↑j ≤ x i ∨ y i + ↑i ≤ y j ∨ y j + ↑j ≤ y i) ∧
+                  ∀ (u v : RealCut),
+                    (endpoint 0 ≤ u ∧ u ≤ endpoint ↑W ∧ endpoint 0 ≤ v ∧ v ≤ endpoint ↑W ↔
+                        ∃ k,
+                          (a < k ∧ k ≤ n) ∧
+                            endpoint (x k) ≤ u ∧
+                              u ≤ endpoint (x k + ↑k) ∧ endpoint (y k) ≤ v ∧ v ≤ endpoint (y k + ↑k)) ∧
+                      ∀ (i j : Nat),
+                        a < i ∧ i ≤ n →
+                          a < j ∧ j ≤ n →
+                            i ≠ j →
+                              ¬((endpoint (x i) < u ∧
+                                    u < endpoint (x i + ↑i) ∧ endpoint (y i) < v ∧ v < endpoint (y i + ↑i)) ∧
+                                  endpoint (x j) < u ∧
+                                    u < endpoint (x j + ↑j) ∧ endpoint (y j) < v ∧ v < endpoint (y j + ↑j))

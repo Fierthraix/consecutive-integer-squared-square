@@ -1,0 +1,13 @@
+Verified SHA256SUMS for 200 files including every Lean source.
+Numbers.lean SHA-256 8da293b194e8c2ea2d4c2951da753a4257ec787cdf97eb492c5688eafbf35624
+cutoff bits 1582050 big-endian SHA-256 989d423807629b920e713a78cd431485eac77f9bcaadd07598896cc919765487
+last bits 2000002 big-endian SHA-256 6d1ebf2d0473bcf6c10933664a386d35a4e5665b8149ffd561f6bb8778515ec0
+side bits 3000001 big-endian SHA-256 903038300d2be6450501d30afd7af0a7863eabcc973cfc512e5fa320c37a71c1
+number of tiles bits 2000002 big-endian SHA-256 2f8daae460cb7524f39cfa7b2155fe1a5e088fccb88d8bdf048ff6d8032544ea
+Exact centered second moment and all dimension bounds pass.
+Recovery of k, A, B, c, d, root class and least representatives passes.
+This arithmetic audit alone makes no inference about placement.
+index bit length 0 side SHA-256 903038300d2be6450501d30afd7af0a7863eabcc973cfc512e5fa320c37a71c1 tile count SHA-256 2f8daae460cb7524f39cfa7b2155fe1a5e088fccb88d8bdf048ff6d8032544ea
+index bit length 1 side SHA-256 25a2e96f998f9550e4b7117a5320de6dc5c993a24834730e32b1dad45a8e7823 tile count SHA-256 41328e16b1b83ecab5e07a60e5434de095ff8798afd25f8eed539969928b262e
+index bit length 150001 side SHA-256 427279c72da8323ec4ca884b70d70f3ce698d2c881916063b0db95012652925b tile count SHA-256 235f56d5b4bccd0aa7d1dabc544f00dfaab1be2dde793a1227c2e3506a855ddd
+All three members passed. Universal coverage and monotonicity are checked separately by Lean.

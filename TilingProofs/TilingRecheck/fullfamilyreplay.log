@@ -1,0 +1,460 @@
+Base: Init Mathlib.Algebra.Order.Archimedean.Real.Basic Mathlib.Order.Interval.Finset.Nat Mathlib.Tactic.Linarith Mathlib.Tactic.Ring Mathlib.Topology.Instances.Real.Lemmas Mathlib.Topology.Order.OrderClosed Std
+Project modules 195 goals RealAudit.all_admissible Progression.distinct_real_tilings
+Replay Seed
+KernelChecked Seed declarations=34 skipped=0
+Replay Initial
+KernelChecked Initial declarations=20 skipped=0
+Replay SeedCalc
+KernelChecked SeedCalc declarations=10 skipped=0
+Replay SeedBounds
+KernelChecked SeedBounds declarations=23 skipped=0
+Replay GridFacts
+Nonlogical GridFacts ScaleGrid.squareSum._unsafe_rec unsafe=false partial=true
+Nonlogical GridFacts ScaleGrid.sumAt._unsafe_rec unsafe=false partial=true
+Nonlogical GridFacts _private.GridFacts.0.ScaleGrid.lowerBound._unsafe_rec unsafe=false partial=true
+Nonlogical GridFacts ScaleGrid.prefixSum._unsafe_rec unsafe=false partial=true
+KernelChecked GridFacts declarations=102 skipped=4
+Replay Packing
+KernelChecked Packing declarations=59 skipped=0
+Replay Refinement
+KernelChecked Refinement declarations=86 skipped=0
+Replay Counting
+KernelChecked Counting declarations=88 skipped=0
+Replay Numbers
+KernelChecked Numbers declarations=26 skipped=0
+Replay Target
+KernelChecked Target declarations=20 skipped=0
+Replay Catalogue
+Nonlogical Catalogue PSR.Catalogue.sort._unsafe_rec unsafe=false partial=true
+Nonlogical Catalogue PSR.Catalogue.place._unsafe_rec unsafe=false partial=true
+KernelChecked Catalogue declarations=37 skipped=2
+Replay TablesA
+KernelChecked TablesA declarations=40 skipped=0
+Replay TablesB
+KernelChecked TablesB declarations=40 skipped=0
+Replay TablesC
+KernelChecked TablesC declarations=40 skipped=0
+Replay Fingerprint
+Nonlogical Fingerprint _private.Fingerprint.0.ScaleFingerprint.product._unsafe_rec unsafe=false partial=true
+KernelChecked Fingerprint declarations=92 skipped=1
+Replay Markers
+KernelChecked Markers declarations=32 skipped=0
+Replay Terminal
+KernelChecked Terminal declarations=25 skipped=0
+Replay ExchangeFacts
+KernelChecked ExchangeFacts declarations=52 skipped=0
+Replay Distinct
+KernelChecked Distinct declarations=27 skipped=0
+Replay CarryFacts
+Nonlogical CarryFacts _private.CarryFacts.0.ScaleCarry.carryFrom._unsafe_rec unsafe=false partial=true
+Nonlogical CarryFacts ScaleCarry.value._unsafe_rec unsafe=false partial=true
+Nonlogical CarryFacts ScaleCarry.IsNormal._unsafe_rec unsafe=false partial=true
+KernelChecked CarryFacts declarations=97 skipped=3
+Replay Stock
+Nonlogical Stock _private.Stock.0.ScaleStock.eval._unsafe_rec unsafe=false partial=true
+Nonlogical Stock _private.Stock.0.ScaleStock.histogram._unsafe_rec unsafe=false partial=true
+Nonlogical Stock _private.Stock.0.ScaleStock.recordAt._unsafe_rec unsafe=false partial=true
+KernelChecked Stock declarations=204 skipped=3
+Replay Reserve
+KernelChecked Reserve declarations=44 skipped=0
+Replay Cuts
+KernelChecked Cuts declarations=34 skipped=0
+Replay Lengths
+KernelChecked Lengths declarations=19 skipped=0
+Replay Pads
+KernelChecked Pads declarations=27 skipped=0
+Replay Flexible
+KernelChecked Flexible declarations=27 skipped=0
+Replay Assembly
+KernelChecked Assembly declarations=25 skipped=0
+Replay Interior
+KernelChecked Interior declarations=14 skipped=0
+Replay Words
+Nonlogical Words PSR.Words.digit._unsafe_rec unsafe=false partial=true
+KernelChecked Words declarations=60 skipped=1
+Replay Schedule
+KernelChecked Schedule declarations=20 skipped=0
+Replay Identity
+KernelChecked Identity declarations=41 skipped=0
+Replay Euclidean
+Nonlogical Euclidean PSR.Euclidean.run._unsafe_rec unsafe=false partial=true
+KernelChecked Euclidean declarations=21 skipped=1
+Replay Rules
+KernelChecked Rules declarations=31 skipped=0
+Replay TerminalRows
+Nonlogical TerminalRows PSR.EndRows.separated._unsafe_rec unsafe=false partial=true
+KernelChecked TerminalRows declarations=30 skipped=1
+Replay TerminalWord
+KernelChecked TerminalWord declarations=37 skipped=0
+Replay CommonMultiple
+Nonlogical CommonMultiple PSR.Fresh.ladder._unsafe_rec unsafe=false partial=true
+KernelChecked CommonMultiple declarations=30 skipped=1
+Replay PrimeSteps
+KernelChecked PrimeSteps declarations=39 skipped=0
+Replay EndLayer
+KernelChecked EndLayer declarations=9 skipped=0
+Replay Siblings
+KernelChecked Siblings declarations=18 skipped=0
+Replay SkipLevel
+KernelChecked SkipLevel declarations=31 skipped=0
+Replay UseLevel
+KernelChecked UseLevel declarations=20 skipped=0
+Replay RouteTrees
+KernelChecked RouteTrees declarations=8 skipped=0
+Replay Dyadic
+KernelChecked Dyadic declarations=23 skipped=0
+Replay QuotientSlots
+KernelChecked QuotientSlots declarations=22 skipped=0
+Replay QuotientCost
+KernelChecked QuotientCost declarations=18 skipped=0
+Replay QuotientBound
+KernelChecked QuotientBound declarations=15 skipped=0
+Replay Compat436
+Nonlogical Compat436 Nat.extendedGcd._unsafe_rec unsafe=false partial=true
+KernelChecked Compat436 declarations=26 skipped=1
+Replay Residues
+KernelChecked Residues declarations=17 skipped=0
+Replay Congruence
+KernelChecked Congruence declarations=23 skipped=0
+Replay Nine
+KernelChecked Nine declarations=38 skipped=0
+Replay Transfer
+KernelChecked Transfer declarations=23 skipped=0
+Replay Bays
+KernelChecked Bays declarations=22 skipped=0
+Replay CubeFlow
+Nonlogical CubeFlow ScaleCube.Edge._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.edgeSum._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.source._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.vertexSum._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.Vertex._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.divergence._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.vertexDecEq._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.distribute._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.target._unsafe_rec unsafe=false partial=true
+Nonlogical CubeFlow ScaleCube.Adjacent._unsafe_rec unsafe=false partial=true
+KernelChecked CubeFlow declarations=111 skipped=10
+Replay PairFlow
+Nonlogical PairFlow ScalePairFlow.incident._unsafe_rec unsafe=false partial=true
+KernelChecked PairFlow declarations=108 skipped=1
+Replay EdgeLift
+KernelChecked EdgeLift declarations=50 skipped=0
+Replay FiberBalance
+KernelChecked FiberBalance declarations=49 skipped=0
+Replay Network
+KernelChecked Network declarations=74 skipped=0
+Replay Diagonal
+KernelChecked Diagonal declarations=44 skipped=0
+Replay Iterated
+Nonlogical Iterated ScaleIterated.unitCap._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.primeFlowCap._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.PrimePoint._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.primeDecEq._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.primeUnit._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.PrimeEdge._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.primeSum._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.primeGraph._unsafe_rec unsafe=false partial=true
+Nonlogical Iterated ScaleIterated.scale._unsafe_rec unsafe=false partial=true
+KernelChecked Iterated declarations=94 skipped=9
+Replay FlowBudget
+KernelChecked FlowBudget declarations=28 skipped=0
+Replay FlowUnit
+KernelChecked FlowUnit declarations=57 skipped=0
+Replay FlexibleCap
+KernelChecked FlexibleCap declarations=19 skipped=0
+Replay TopFlow
+KernelChecked TopFlow declarations=27 skipped=0
+Replay Requests
+KernelChecked Requests declarations=61 skipped=0
+Replay Ledger
+KernelChecked Ledger declarations=17 skipped=0
+Replay Sites
+KernelChecked Sites declarations=21 skipped=0
+Replay Bounds
+KernelChecked Bounds declarations=31 skipped=0
+Replay Shelves
+KernelChecked Shelves declarations=33 skipped=0
+Replay Boundary
+KernelChecked Boundary declarations=38 skipped=0
+Replay Outer
+KernelChecked Outer declarations=44 skipped=0
+Replay Collar
+Nonlogical Collar ScaleCollar.rangeSum._unsafe_rec unsafe=false partial=true
+KernelChecked Collar declarations=78 skipped=1
+Replay MixedBoard
+Nonlogical MixedBoard PSR.Mixed.triangular._unsafe_rec unsafe=false partial=true
+KernelChecked MixedBoard declarations=168 skipped=1
+Replay Mixed
+KernelChecked Mixed declarations=108 skipped=0
+Replay Staggered
+Nonlogical Staggered ScaleStaggered.columnCut._unsafe_rec unsafe=false partial=true
+Nonlogical Staggered ScaleStaggered.rowStart._unsafe_rec unsafe=false partial=true
+Nonlogical Staggered ScaleStaggered.rowCut._unsafe_rec unsafe=false partial=true
+Nonlogical Staggered ScaleStaggered.columnStart._unsafe_rec unsafe=false partial=true
+KernelChecked Staggered declarations=102 skipped=4
+Replay StaggeredBoard
+KernelChecked StaggeredBoard declarations=72 skipped=0
+Replay StaggeredWalls
+KernelChecked StaggeredWalls declarations=43 skipped=0
+Replay Uniform
+KernelChecked Uniform declarations=66 skipped=0
+Replay SmallBoard
+KernelChecked SmallBoard declarations=20 skipped=0
+Replay Inventory
+Nonlogical Inventory PSR.Example.Board.ctorIdx._impl unsafe=true partial=false
+KernelChecked Inventory declarations=42 skipped=1
+Replay MergeFlow
+KernelChecked MergeFlow declarations=17 skipped=0
+Replay Supply
+KernelChecked Supply declarations=97 skipped=0
+Replay Conclusion
+KernelChecked Conclusion declarations=29 skipped=0
+Replay Synthesis
+KernelChecked Synthesis declarations=1 skipped=0
+Replay ShelfGaps
+KernelChecked ShelfGaps declarations=28 skipped=0
+Replay RouteGrid
+KernelChecked RouteGrid declarations=42 skipped=0
+Replay ShortDivision
+KernelChecked ShortDivision declarations=15 skipped=0
+Replay FreshPrimes
+KernelChecked FreshPrimes declarations=9 skipped=0
+Replay TableSupply
+KernelChecked TableSupply declarations=39 skipped=0
+Replay CutCheck
+Nonlogical CutCheck PSR.Fixed.quotients._unsafe_rec unsafe=false partial=true
+KernelChecked CutCheck declarations=43 skipped=1
+Replay EndTest
+Nonlogical EndTest PSR.Fixed.applyRows._unsafe_rec unsafe=false partial=true
+Nonlogical EndTest PSR.Fixed.loop._unsafe_rec unsafe=false partial=true
+KernelChecked EndTest declarations=30 skipped=2
+Replay Blocks
+Nonlogical Blocks PSR.Fixed.asc._unsafe_rec unsafe=false partial=true
+KernelChecked Blocks declarations=66 skipped=1
+Replay Rounds
+Nonlogical Rounds PSR.Fixed.shape._unsafe_rec unsafe=false partial=true
+Nonlogical Rounds PSR.Fixed.pools._unsafe_rec unsafe=false partial=true
+KernelChecked Rounds declarations=45 skipped=2
+Replay Stack
+KernelChecked Stack declarations=6 skipped=0
+Replay Frames
+KernelChecked Frames declarations=21 skipped=0
+Replay RegularA01
+KernelChecked RegularA01 declarations=20 skipped=0
+Replay RegularA06
+KernelChecked RegularA06 declarations=20 skipped=0
+Replay RegularA11
+KernelChecked RegularA11 declarations=20 skipped=0
+Replay RegularA16
+KernelChecked RegularA16 declarations=20 skipped=0
+Replay RegularA21
+KernelChecked RegularA21 declarations=20 skipped=0
+Replay RegularA26
+KernelChecked RegularA26 declarations=20 skipped=0
+Replay RegularB01
+KernelChecked RegularB01 declarations=20 skipped=0
+Replay RegularB06
+KernelChecked RegularB06 declarations=20 skipped=0
+Replay RegularB11
+KernelChecked RegularB11 declarations=20 skipped=0
+Replay RegularB16
+KernelChecked RegularB16 declarations=20 skipped=0
+Replay RegularB21
+KernelChecked RegularB21 declarations=20 skipped=0
+Replay RegularB26
+KernelChecked RegularB26 declarations=20 skipped=0
+Replay RegularC01
+KernelChecked RegularC01 declarations=20 skipped=0
+Replay RegularC06
+KernelChecked RegularC06 declarations=20 skipped=0
+Replay RegularC11
+KernelChecked RegularC11 declarations=20 skipped=0
+Replay RegularC16
+KernelChecked RegularC16 declarations=20 skipped=0
+Replay RegularC21
+KernelChecked RegularC21 declarations=20 skipped=0
+Replay RegularC26
+KernelChecked RegularC26 declarations=20 skipped=0
+Replay AllOrdinary
+KernelChecked AllOrdinary declarations=4 skipped=0
+Replay EndA00
+KernelChecked EndA00 declarations=32 skipped=0
+Replay EndA10
+KernelChecked EndA10 declarations=32 skipped=0
+Replay EndA20
+KernelChecked EndA20 declarations=32 skipped=0
+Replay EndA30
+KernelChecked EndA30 declarations=32 skipped=0
+Replay EndA40
+KernelChecked EndA40 declarations=32 skipped=0
+Replay EndA50
+KernelChecked EndA50 declarations=32 skipped=0
+Replay EndA60
+KernelChecked EndA60 declarations=32 skipped=0
+Replay EndA70
+KernelChecked EndA70 declarations=32 skipped=0
+Replay EndA80
+KernelChecked EndA80 declarations=32 skipped=0
+Replay WholeA
+KernelChecked WholeA declarations=71 skipped=0
+Replay EndB00
+KernelChecked EndB00 declarations=32 skipped=0
+Replay EndB10
+KernelChecked EndB10 declarations=32 skipped=0
+Replay EndB20
+KernelChecked EndB20 declarations=32 skipped=0
+Replay EndB30
+KernelChecked EndB30 declarations=32 skipped=0
+Replay EndB40
+KernelChecked EndB40 declarations=32 skipped=0
+Replay EndB50
+KernelChecked EndB50 declarations=32 skipped=0
+Replay EndB60
+KernelChecked EndB60 declarations=32 skipped=0
+Replay EndB70
+KernelChecked EndB70 declarations=32 skipped=0
+Replay EndB80
+KernelChecked EndB80 declarations=32 skipped=0
+Replay WholeB
+KernelChecked WholeB declarations=71 skipped=0
+Replay EndC00
+KernelChecked EndC00 declarations=32 skipped=0
+Replay EndC10
+KernelChecked EndC10 declarations=32 skipped=0
+Replay EndC20
+KernelChecked EndC20 declarations=32 skipped=0
+Replay EndC30
+KernelChecked EndC30 declarations=32 skipped=0
+Replay EndC40
+KernelChecked EndC40 declarations=32 skipped=0
+Replay EndC50
+KernelChecked EndC50 declarations=32 skipped=0
+Replay EndC60
+KernelChecked EndC60 declarations=32 skipped=0
+Replay EndC70
+KernelChecked EndC70 declarations=32 skipped=0
+Replay EndC80
+KernelChecked EndC80 declarations=32 skipped=0
+Replay WholeC
+KernelChecked WholeC declarations=71 skipped=0
+Replay VerifiedTables
+KernelChecked VerifiedTables declarations=11 skipped=0
+Replay Aggregate
+KernelChecked Aggregate declarations=25 skipped=0
+Replay Spread
+Nonlogical Spread PSR.Spread.tails._unsafe_rec unsafe=false partial=true
+KernelChecked Spread declarations=27 skipped=1
+Replay Powers
+KernelChecked Powers declarations=23 skipped=0
+Replay Sieve
+KernelChecked Sieve declarations=35 skipped=0
+Replay PrimeWindows
+KernelChecked PrimeWindows declarations=28 skipped=0
+Replay PanelCut
+KernelChecked PanelCut declarations=10 skipped=0
+Replay GapGeometry
+KernelChecked GapGeometry declarations=19 skipped=0
+Replay Invoices
+KernelChecked Invoices declarations=15 skipped=0
+Replay Apportion
+KernelChecked Apportion declarations=38 skipped=0
+Replay BandScalesList
+KernelChecked BandScalesList declarations=23 skipped=0
+Replay BandBinomial
+Nonlogical BandBinomial PSR.Band.choose._unsafe_rec unsafe=false partial=true
+Nonlogical BandBinomial PSR.Band.factorial._unsafe_rec unsafe=false partial=true
+KernelChecked BandBinomial declarations=63 skipped=2
+Replay BandValuation
+Nonlogical BandValuation PSR.Band.valuation._unsafe_rec unsafe=false partial=true
+KernelChecked BandValuation declarations=33 skipped=1
+Replay BandFactorial
+Nonlogical BandFactorial PSR.Band.floorCount._unsafe_rec unsafe=false partial=true
+Nonlogical BandFactorial PSR.Band.carry._unsafe_rec unsafe=false partial=true
+Nonlogical BandFactorial PSR.Band.powerCount._unsafe_rec unsafe=false partial=true
+KernelChecked BandFactorial declarations=52 skipped=3
+Replay BandPrimorial
+KernelChecked BandPrimorial declarations=56 skipped=0
+Replay BandSupply
+KernelChecked BandSupply declarations=24 skipped=0
+Replay BandScalesPrime
+KernelChecked BandScalesPrime declarations=21 skipped=0
+Replay BandScales
+KernelChecked BandScales declarations=32 skipped=0
+Replay BandIndex
+Nonlogical BandIndex PSR.Band.cubeList._unsafe_rec unsafe=false partial=true
+Nonlogical BandIndex PSR.Band.cubeRank._unsafe_rec unsafe=false partial=true
+Nonlogical BandIndex PSR.Band.primeList._unsafe_rec unsafe=false partial=true
+KernelChecked BandIndex declarations=69 skipped=3
+Replay BandProductFactors
+KernelChecked BandProductFactors declarations=47 skipped=0
+Replay BandProductWords
+Nonlogical BandProductWords PSR.Band.words._unsafe_rec unsafe=false partial=true
+Nonlogical BandProductWords PSR.Band.factorWord._unsafe_rec unsafe=false partial=true
+KernelChecked BandProductWords declarations=29 skipped=2
+Replay BandProduct
+KernelChecked BandProduct declarations=56 skipped=0
+Replay ScaleDeck
+KernelChecked ScaleDeck declarations=12 skipped=0
+Replay Discount
+KernelChecked Discount declarations=32 skipped=0
+Replay Zones
+KernelChecked Zones declarations=22 skipped=0
+Replay Accounts
+KernelChecked Accounts declarations=23 skipped=0
+Replay CollectFlow
+KernelChecked CollectFlow declarations=16 skipped=0
+Replay DemandMap
+KernelChecked DemandMap declarations=27 skipped=0
+Replay ForwardShift
+KernelChecked ForwardShift declarations=34 skipped=0
+Replay Contacts
+KernelChecked Contacts declarations=20 skipped=0
+Replay Compartments
+KernelChecked Compartments declarations=45 skipped=0
+Replay SiteCut
+KernelChecked SiteCut declarations=16 skipped=0
+Replay Booking
+KernelChecked Booking declarations=20 skipped=0
+Replay BlockSize
+KernelChecked BlockSize declarations=10 skipped=0
+Replay Carried
+KernelChecked Carried declarations=19 skipped=0
+Replay Placement
+KernelChecked Placement declarations=8 skipped=0
+Replay BandMixed
+KernelChecked BandMixed declarations=60 skipped=0
+Replay BandSeriesCore
+KernelChecked BandSeriesCore declarations=56 skipped=0
+Replay BandSeriesResidue
+KernelChecked BandSeriesResidue declarations=48 skipped=0
+Replay BandSeriesAssemble
+KernelChecked BandSeriesAssemble declarations=58 skipped=0
+Replay BandSeries
+KernelChecked BandSeries declarations=47 skipped=0
+Replay BandBoardsBase
+KernelChecked BandBoardsBase declarations=82 skipped=0
+Replay BandBoardsKinds
+KernelChecked BandBoardsKinds declarations=77 skipped=0
+Replay SiteBoards
+KernelChecked SiteBoards declarations=15 skipped=0
+Replay BandBoardsChunks
+KernelChecked BandBoardsChunks declarations=44 skipped=0
+Replay BandBoards
+KernelChecked BandBoards declarations=22 skipped=0
+Replay Surface
+KernelChecked Surface declarations=17 skipped=0
+Replay ShelfCost
+KernelChecked ShelfCost declarations=11 skipped=0
+Replay ShelfTransfer
+KernelChecked ShelfTransfer declarations=5 skipped=0
+Replay RealAudit
+KernelChecked RealAudit declarations=39 skipped=0
+Replay FamilySquare
+KernelChecked FamilySquare declarations=5 skipped=0
+Replay Many
+KernelChecked Many declarations=3 skipped=0
+Closure RealAudit.all_admissible local=5598 modules=189 axioms=[Quot.sound, Classical.choice, propext]
+Sources RealAudit.all_admissible Accounts Aggregate AllOrdinary Apportion Assembly BandBinomial BandBoards BandBoardsBase BandBoardsChunks BandBoardsKinds BandFactorial BandIndex BandMixed BandPrimorial BandProduct BandProductFactors BandProductWords BandScales BandScalesList BandScalesPrime BandSeries BandSeriesAssemble BandSeriesCore BandSeriesResidue BandSupply BandValuation Bays BlockSize Blocks Booking Boundary Bounds Carried CarryFacts Catalogue Collar CollectFlow CommonMultiple Compartments Compat436 Conclusion Congruence Contacts Counting CubeFlow CutCheck Cuts DemandMap Diagonal Discount Distinct Dyadic EdgeLift EndA00 EndA10 EndA20 EndA30 EndA40 EndA50 EndA60 EndA70 EndA80 EndB00 EndB10 EndB20 EndB30 EndB40 EndB50 EndB60 EndB70 EndB80 EndC00 EndC10 EndC20 EndC30 EndC40 EndC50 EndC60 EndC70 EndC80 EndLayer EndTest Euclidean ExchangeFacts FamilySquare FiberBalance Fingerprint Flexible FlexibleCap FlowBudget FlowUnit ForwardShift Frames FreshPrimes GapGeometry GridFacts Identity Interior Inventory Invoices Iterated Ledger Lengths Markers MergeFlow Mixed MixedBoard Network Nine Numbers Outer Packing Pads PairFlow PanelCut Placement Powers PrimeSteps PrimeWindows QuotientBound QuotientCost QuotientSlots RealAudit Refinement RegularA01 RegularA06 RegularA11 RegularA16 RegularA21 RegularA26 RegularB01 RegularB06 RegularB11 RegularB16 RegularB21 RegularB26 RegularC01 RegularC06 RegularC11 RegularC16 RegularC21 RegularC26 Requests Reserve Residues Rounds RouteGrid RouteTrees Rules ScaleDeck Schedule ShelfCost ShelfGaps ShelfTransfer Shelves ShortDivision Siblings Sieve SiteBoards SiteCut Sites SkipLevel SmallBoard Spread Stack Staggered StaggeredBoard StaggeredWalls Stock Supply Surface TableSupply TablesA TablesB TablesC Target Terminal TerminalRows TerminalWord TopFlow Transfer Uniform UseLevel VerifiedTables WholeA WholeB WholeC Words Zones
+Closure Progression.distinct_real_tilings local=5675 modules=194 axioms=[Quot.sound, Classical.choice, propext]
+Sources Progression.distinct_real_tilings Accounts Aggregate AllOrdinary Apportion Assembly BandBinomial BandBoards BandBoardsBase BandBoardsChunks BandBoardsKinds BandFactorial BandIndex BandMixed BandPrimorial BandProduct BandProductFactors BandProductWords BandScales BandScalesList BandScalesPrime BandSeries BandSeriesAssemble BandSeriesCore BandSeriesResidue BandSupply BandValuation Bays BlockSize Blocks Booking Boundary Bounds Carried CarryFacts Catalogue Collar CollectFlow CommonMultiple Compartments Compat436 Conclusion Congruence Contacts Counting CubeFlow CutCheck Cuts DemandMap Diagonal Discount Distinct Dyadic EdgeLift EndA00 EndA10 EndA20 EndA30 EndA40 EndA50 EndA60 EndA70 EndA80 EndB00 EndB10 EndB20 EndB30 EndB40 EndB50 EndB60 EndB70 EndB80 EndC00 EndC10 EndC20 EndC30 EndC40 EndC50 EndC60 EndC70 EndC80 EndLayer EndTest Euclidean ExchangeFacts FamilySquare FiberBalance Fingerprint Flexible FlexibleCap FlowBudget FlowUnit ForwardShift Frames FreshPrimes GapGeometry GridFacts Identity Initial Interior Inventory Invoices Iterated Ledger Lengths Many Markers MergeFlow Mixed MixedBoard Network Nine Numbers Outer Packing Pads PairFlow PanelCut Placement Powers PrimeSteps PrimeWindows QuotientBound QuotientCost QuotientSlots RealAudit Refinement RegularA01 RegularA06 RegularA11 RegularA16 RegularA21 RegularA26 RegularB01 RegularB06 RegularB11 RegularB16 RegularB21 RegularB26 RegularC01 RegularC06 RegularC11 RegularC16 RegularC21 RegularC26 Requests Reserve Residues Rounds RouteGrid RouteTrees Rules ScaleDeck Schedule Seed SeedBounds SeedCalc ShelfCost ShelfGaps ShelfTransfer Shelves ShortDivision Siblings Sieve SiteBoards SiteCut Sites SkipLevel SmallBoard Spread Stack Staggered StaggeredBoard StaggeredWalls Stock Supply Surface TableSupply TablesA TablesB TablesC Target Terminal TerminalRows TerminalWord TopFlow Transfer Uniform UseLevel VerifiedTables WholeA WholeB WholeC Words Zones
+ReplayOK files=195 goals=2

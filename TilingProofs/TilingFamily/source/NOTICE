@@ -1,0 +1,38 @@
+Consecutive integer square tiling, 29 December 2026
+This is an AI-assisted adaptation of Nao Morikawa's PSR-68 proof,
+A perfect sequential rectangle with one square of each side from 1 to n.
+https://github.com/cahlchang/perfect-sequential-rectangle-lean/releases/tag/v1.0.0
+https://hexagonmath.org/2612.09192v1
+The original Lean sources and verification software are under Apache 2.0.
+See UPSTREAM-LICENSE, UPSTREAM-NOTICE and PSR-LICENSE.md, including
+the credits for the dissection data supplied via Sinity's repository.
+Original credits remain with the upstream authors and contributors.
+The original proof concerns a different rectangle, with no omitted sizes.
+The upstream authors have not reviewed this adaptation.
+
+Added Numbers.lean and SquareResult.lean. The latter adapts the final
+coverage arguments in Packing, Boundary and RealRectangle for a new set
+of labels. The checker ReplayProof.lean is unchanged. New orchestration
+and an optional integer witness generator accompany the package.
+
+Modified proof modules for new target dimensions, label partition,
+area and shelf estimates, and the refinement statement:
+Assembly
+BandBoards
+BandBoardsBase
+BandScales
+BandSeries
+BandSeriesAssemble
+Boundary
+Conclusion
+Distinct
+Outer
+RouteGrid
+ShelfCost
+ShelfGaps
+ShortDivision
+Surface
+Synthesis
+TableSupply
+Target
+VerifiedTables

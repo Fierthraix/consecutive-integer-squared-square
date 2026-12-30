@@ -47,3 +47,9 @@ python verify.py --jobs 2
 One worker is suitable for a smaller machine. The driver builds the 189 proof modules with warnings as errors, then runs a separate kernel replay from the standard library and checks both target dependency closures. The replay program is separate from the proof. For the proof statement, read the last theorem in `src/SquareResult.lean`. For the underlying endpoint order see `src/Continuum.lean`. The optional `witness.py` requires gmpy2 only to regenerate the three input integers.
 
 The original PSR-68 complete archive has SHA-256 digest `231fb367ecdf189b0c70f530e11f17636fe93a32329ef1a67afe955a4c3329d9`. The source credits and change inventory accompany this package. The upstream authors have not been asked to endorse this adaptation.
+
+## Follow-up: a certified finite family in the real plane
+
+See [TilingProofs](TilingProofs/README.md) for an independent audit of the original construction and a new Lean theorem, [Progression.distinct_real_tilings](TilingProofs/TilingFamily/Many.lean), giving at least **2^150000 + 1** distinct board sides and tile counts. The closed-square coverage and disjoint interior statement is in Mathlib's real plane. The family is finite; it does not assert infinitely many examples, sizes beginning at 1, or minimality. Dimensions remain enormous.
+
+The supplied [verification records](TilingProofs/TilingRecheck/RECHECK.md) include a fresh rebuild and kernel replay of 195 local modules (7,129 logical declarations), and a separate arithmetic check. The new Lean proofs use version 4.36.0; the original standalone proof remains unchanged on 4.37.1. The research is AI-assisted and no priority claim is intended. Upstream notices, licenses and the exact cited upstream archive used for the attribution audit are preserved.

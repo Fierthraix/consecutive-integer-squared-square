@@ -1,0 +1,15 @@
+'RealAudit.witness_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealAudit.consecutive_real_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealAudit.consecutive_real_squares :
+  ∃ a n W,
+    2 ≤ a ∧
+      a < n ∧
+        n < W ∧
+          (Finset.Icc a n).card = n + 1 - a ∧
+            ∃ p,
+              ⋃ k ∈ Icc a n, Icc (↑(p k).1) (↑(p k).1 + ↑k) ×ˢ Icc (↑(p k).2) (↑(p k).2 + ↑k) = Icc 0 ↑W ×ˢ Icc 0 ↑W ∧
+                ((Icc a n).PairwiseDisjoint fun k =>
+                    interior (Icc (↑(p k).1) (↑(p k).1 + ↑k) ×ˢ Icc (↑(p k).2) (↑(p k).2 + ↑k))) ∧
+                  InjOn (tile p) (Icc a n) ∧
+                    (∀ k ∈ Icc a n, (interior (tile p k)).Nonempty) ∧
+                      ∀ pt ∈ Ico 0 ↑W ×ˢ Ico 0 ↑W, ∃! k, k ∈ Icc a n ∧ pt ∈ halfTile p k

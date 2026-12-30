@@ -1,0 +1,224 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Reusing 0 modules
+OK Aggregate
+OK BandScalesList
+OK BandBinomial
+OK Bounds
+OK Compat436
+OK CarryFacts
+OK Fingerprint
+OK ExchangeFacts
+OK CubeFlow
+OK Numbers
+OK Spread
+OK GridFacts
+OK BandValuation
+OK Staggered
+OK Markers
+OK Stock
+OK Collar
+OK PairFlow
+OK Packing
+OK BandFactorial
+OK Lengths
+OK Reserve
+OK StaggeredBoard
+OK Refinement
+OK Counting
+OK BandPrimorial
+OK StaggeredWalls
+OK Cuts
+OK EdgeLift
+OK SmallBoard
+OK Target
+OK MixedBoard
+OK Euclidean
+OK BandSupply
+OK Uniform
+OK Residues
+OK Pads
+OK Catalogue
+OK Boundary
+OK FiberBalance
+OK Distinct
+OK BandScalesPrime
+OK Flexible
+OK Transfer
+OK Mixed
+OK TablesA
+OK Continuum
+OK TablesB
+OK TablesC
+OK Assembly
+OK Bays
+OK Terminal
+OK Network
+OK Interior
+OK Shelves
+OK Words
+OK Diagonal
+OK Schedule
+OK Identity
+OK Iterated
+OK Rules
+OK FlowBudget
+OK TerminalRows
+OK Congruence
+OK FlowUnit
+OK TerminalWord
+OK FlexibleCap
+OK Nine
+OK PrimeSteps
+OK CommonMultiple
+OK TopFlow
+OK EndLayer
+OK Powers
+OK Requests
+OK Siblings
+OK Ledger
+OK MergeFlow
+OK SkipLevel
+OK Sites
+OK UseLevel
+OK Outer
+OK Supply
+OK RouteTrees
+OK BandScales
+OK Inventory
+OK Dyadic
+OK BandSeriesCore
+OK BandIndex
+OK Conclusion
+OK BandMixed
+OK QuotientSlots
+OK Synthesis
+OK BandSeriesResidue
+OK BandProductFactors
+OK ShelfGaps
+OK QuotientCost
+OK BandSeriesAssemble
+OK BandProductWords
+OK RouteGrid
+OK QuotientBound
+OK BandSeries
+OK ShortDivision
+OK BandProduct
+OK FreshPrimes
+OK TableSupply
+OK Sieve
+OK CutCheck
+OK ScaleDeck
+OK EndTest
+OK PrimeWindows
+OK PanelCut
+OK Blocks
+OK GapGeometry
+OK EndA10
+OK EndA00
+OK EndA20
+OK EndA30
+OK EndA40
+OK EndA50
+OK EndA60
+OK EndA70
+OK EndA80
+OK EndB10
+OK EndB00
+OK EndB20
+OK EndB30
+OK EndB40
+OK EndB50
+OK EndB60
+OK EndB70
+OK EndB80
+OK EndC00
+OK EndC10
+OK EndC20
+OK EndC30
+OK EndC50
+OK EndC40
+OK EndC60
+OK EndC70
+OK EndC80
+OK RegularA01
+OK RegularA06
+OK RegularA11
+OK RegularA16
+OK RegularA21
+OK RegularA26
+OK RegularB01
+OK RegularB06
+OK RegularB11
+OK RegularB16
+OK RegularB21
+OK RegularB26
+OK RegularC01
+OK RegularC06
+OK RegularC11
+OK RegularC16
+OK Rounds
+OK RegularC21
+OK RegularC26
+OK Invoices
+OK Stack
+OK Apportion
+OK Frames
+OK AllOrdinary
+OK Discount
+OK WholeB
+OK WholeA
+OK WholeC
+OK Zones
+OK VerifiedTables
+OK Accounts
+OK BandBoardsBase
+OK CollectFlow
+OK DemandMap
+OK BandBoardsKinds
+OK ForwardShift
+OK BandBoardsChunks
+OK Contacts
+OK BandBoards
+OK Compartments
+OK BlockSize
+OK SiteCut
+OK Booking
+OK Carried
+OK Placement
+OK SiteBoards
+OK Surface
+OK ShelfCost
+OK ShelfTransfer
+OK SquareResult
+Built 190 Failed [] Blocked 0
+Verified SHA256SUMS for 200 files including every Lean source.
+Numbers.lean SHA-256 8da293b194e8c2ea2d4c2951da753a4257ec787cdf97eb492c5688eafbf35624
+cutoff bits 1582050 big-endian SHA-256 989d423807629b920e713a78cd431485eac77f9bcaadd07598896cc919765487
+last bits 2000002 big-endian SHA-256 6d1ebf2d0473bcf6c10933664a386d35a4e5665b8149ffd561f6bb8778515ec0
+side bits 3000001 big-endian SHA-256 903038300d2be6450501d30afd7af0a7863eabcc973cfc512e5fa320c37a71c1
+number of tiles bits 2000002 big-endian SHA-256 2f8daae460cb7524f39cfa7b2155fe1a5e088fccb88d8bdf048ff6d8032544ea
+Exact centered second moment and all dimension bounds pass.
+Recovery of k, A, B, c, d, root class and least representatives passes.
+This arithmetic audit alone makes no inference about placement.
+a0 1582050
+k0 1000001
+h0 2000001
+p0 835899
+e0 417948
+f0 835899
+'Progression.initial' does not depend on any axioms
+'RealAudit.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RealAudit.all_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealAudit.all_admissible (a n W : ℕ) (ha : 1 ≤ a) (ha' : a < 2 ^ 1600000) (hn : 2 ^ 2000000 ≤ n) (hn' : n ≤ 2 ^ 2000002)
+  (hW : 2 ^ 3000000 ≤ W) (hW' : W ≤ 2 ^ 3000002)
+  (area : 6 * (W * W) + a * (a + 1) * (2 * a + 1) = n * (n + 1) * (2 * n + 1)) :
+  2 ≤ a + 1 ∧ a + 1 < n ∧ n < W ∧ ∃ p, Perfect (a + 1) n W p
+'Progression.distinct_real_tilings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Progression.distinct_real_tilings :
+  ∃ a n W,
+    StrictMono W ∧
+      (StrictMono fun i => (Finset.Icc (a i) (n i)).card) ∧
+        ∀ (i : Fin (2 ^ 150000 + 1)), 2 ≤ a i ∧ a i < n i ∧ n i < W i ∧ ∃ p, Perfect (a i) (n i) (W i) p
+'RealAudit.all_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Progression.distinct_real_tilings' depends on axioms: [propext, Classical.choice, Quot.sound]

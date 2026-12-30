@@ -1,0 +1,25 @@
+PSR-68 archive SHA-256 matches the claimed release.
+Exact matches 169 of 190 files, including ReplayProof: True
+Added: Numbers SquareResult
+Unselected from Base: ActivePatch Carrying CellTransfer CoordinateFacts Crossing EndToEnd FinalRectangle FullTrace Occupied PhysicalLedger PositiveSites RealRectangle Receipts Shifted
+Changed: 19 files
+  Assembly + 4 - 2
+  BandBoards + 3 - 1
+  BandBoardsBase + 4 - 5
+  BandScales + 5 - 10
+  BandSeries + 22 - 14
+  BandSeriesAssemble + 27 - 7
+  Boundary + 3 - 23
+  Conclusion + 3 - 1
+  Distinct + 9 - 6
+  Outer + 3 - 1
+  RouteGrid + 3 - 1
+  ShelfCost + 12 - 10
+  ShelfGaps + 3 - 1
+  ShortDivision + 3 - 1
+  Surface + 26 - 1
+  Synthesis + 3 - 8
+  TableSupply + 3 - 1
+  Target + 29 - 51
+  VerifiedTables + 3 - 1
+The change inventory agrees with NOTICE.

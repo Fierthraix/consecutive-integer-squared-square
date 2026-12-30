@@ -1,0 +1,6 @@
+'Progression.distinct_real_tilings' depends on axioms: [propext, Classical.choice, Quot.sound]
+Progression.distinct_real_tilings :
+  ∃ a n W,
+    StrictMono W ∧
+      (StrictMono fun i => (Finset.Icc (a i) (n i)).card) ∧
+        ∀ (i : Fin (2 ^ 150000 + 1)), 2 ≤ a i ∧ a i < n i ∧ n i < W i ∧ ∃ p, Perfect (a i) (n i) (W i) p

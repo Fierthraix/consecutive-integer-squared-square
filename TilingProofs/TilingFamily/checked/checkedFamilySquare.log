@@ -1,0 +1,5 @@
+'RealAudit.all_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+RealAudit.all_admissible (a n W : ℕ) (ha : 1 ≤ a) (ha' : a < 2 ^ 1600000) (hn : 2 ^ 2000000 ≤ n) (hn' : n ≤ 2 ^ 2000002)
+  (hW : 2 ^ 3000000 ≤ W) (hW' : W ≤ 2 ^ 3000002)
+  (area : 6 * (W * W) + a * (a + 1) * (2 * a + 1) = n * (n + 1) * (2 * n + 1)) :
+  2 ≤ a + 1 ∧ a + 1 < n ∧ n < W ∧ ∃ p, Perfect (a + 1) n W p

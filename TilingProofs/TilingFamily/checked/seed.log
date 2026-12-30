@@ -1,0 +1,15 @@
+Verified SHA256SUMS for 200 files including every Lean source.
+Numbers.lean SHA-256 8da293b194e8c2ea2d4c2951da753a4257ec787cdf97eb492c5688eafbf35624
+cutoff bits 1582050 big-endian SHA-256 989d423807629b920e713a78cd431485eac77f9bcaadd07598896cc919765487
+last bits 2000002 big-endian SHA-256 6d1ebf2d0473bcf6c10933664a386d35a4e5665b8149ffd561f6bb8778515ec0
+side bits 3000001 big-endian SHA-256 903038300d2be6450501d30afd7af0a7863eabcc973cfc512e5fa320c37a71c1
+number of tiles bits 2000002 big-endian SHA-256 2f8daae460cb7524f39cfa7b2155fe1a5e088fccb88d8bdf048ff6d8032544ea
+Exact centered second moment and all dimension bounds pass.
+Recovery of k, A, B, c, d, root class and least representatives passes.
+This arithmetic audit alone makes no inference about placement.
+a0 1582050
+k0 1000001
+h0 2000001
+p0 835899
+e0 417948
+f0 835899
